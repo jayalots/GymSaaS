@@ -1,0 +1,11 @@
+C:\Users\Admin\Documents\jay\GYMSAAS\GymSaaS\GymSaaS.Core\bin\Debug\net9.0\GymSaaS.Core.deps.json
+C:\Users\Admin\Documents\jay\GYMSAAS\GymSaaS\GymSaaS.Core\bin\Debug\net9.0\GymSaaS.Core.dll
+C:\Users\Admin\Documents\jay\GYMSAAS\GymSaaS\GymSaaS.Core\bin\Debug\net9.0\GymSaaS.Core.pdb
+C:\Users\Admin\Documents\jay\GYMSAAS\GymSaaS\GymSaaS.Core\obj\Debug\net9.0\GymSaaS.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\jay\GYMSAAS\GymSaaS\GymSaaS.Core\obj\Debug\net9.0\GymSaaS.Core.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\jay\GYMSAAS\GymSaaS\GymSaaS.Core\obj\Debug\net9.0\GymSaaS.Core.AssemblyInfo.cs
+C:\Users\Admin\Documents\jay\GYMSAAS\GymSaaS\GymSaaS.Core\obj\Debug\net9.0\GymSaaS.Core.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\jay\GYMSAAS\GymSaaS\GymSaaS.Core\obj\Debug\net9.0\GymSaaS.Core.dll
+C:\Users\Admin\Documents\jay\GYMSAAS\GymSaaS\GymSaaS.Core\obj\Debug\net9.0\refint\GymSaaS.Core.dll
+C:\Users\Admin\Documents\jay\GYMSAAS\GymSaaS\GymSaaS.Core\obj\Debug\net9.0\GymSaaS.Core.pdb
+C:\Users\Admin\Documents\jay\GYMSAAS\GymSaaS\GymSaaS.Core\obj\Debug\net9.0\ref\GymSaaS.Core.dll
