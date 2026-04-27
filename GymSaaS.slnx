@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GymSaaS.API/GymSaaS.API.csproj" />
+  <Project Path="GymSaaS.Core/GymSaaS.Core.csproj" />
+  <Project Path="GymSaaS.Infrastructure/GymSaaS.Infrastructure.csproj" />
+</Solution>
